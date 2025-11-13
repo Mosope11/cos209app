@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cos209app/static/css/main.95456bec.css",
+    "main.js": "/cos209app/static/js/main.29073bac.js",
+    "static/js/453.1992fbee.chunk.js": "/cos209app/static/js/453.1992fbee.chunk.js",
+    "index.html": "/cos209app/index.html",
+    "main.95456bec.css.map": "/cos209app/static/css/main.95456bec.css.map",
+    "main.29073bac.js.map": "/cos209app/static/js/main.29073bac.js.map",
+    "453.1992fbee.chunk.js.map": "/cos209app/static/js/453.1992fbee.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.95456bec.css",
+    "static/js/main.29073bac.js"
+  ]
+}
